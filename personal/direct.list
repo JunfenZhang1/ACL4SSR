@@ -7,3 +7,6 @@
 
 # HLTV：CS2 比赛及选手数据
 DOMAIN-SUFFIX,hltv.org
+
+# Cloudflare 人机验证服务：保持与 HLTV 一致的直连出口
+DOMAIN,challenges.cloudflare.com
