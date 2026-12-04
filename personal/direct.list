@@ -1,12 +1,12 @@
-# 自定义直连规则：仅记录你明确指定直连的域名。
+# 自定义国内服务规则：记录你指定默认直连、可通过国内服务组切换出口的域名。
 # 以 # 开头的行是注释，不参与匹配。
 # 后续每行写一条 DOMAIN-SUFFIX,域名（覆盖域名及其子域名）。
 # 仅匹配一个完整域名时，使用 DOMAIN,域名。
 # rule-provider 使用 behavior: classical 和 format: text。
-# 在主配置 rules 前部引用：RULE-SET,personal-direct,DIRECT
+# 在主配置 rules 前部引用：RULE-SET,personal-direct,🇨🇳 国内服务
 
 # HLTV：CS2 比赛及选手数据
 DOMAIN-SUFFIX,hltv.org
 
-# Cloudflare 人机验证服务：保持与 HLTV 一致的直连出口
+# Cloudflare 人机验证服务：保持与 HLTV 一致的国内服务出口
 DOMAIN,challenges.cloudflare.com
